@@ -166,7 +166,7 @@ def render(source):
                                 leading=size * 1.25 if research else 11.8, textColor=colors.HexColor('#262626'),
                                 spaceAfter=3 if research else 2, allowWidows=0, allowOrphans=0)
     heading_style = ParagraphStyle('heading', parent=body_style, fontName='CVSans-Bold',
-                                  fontSize=13, leading=16, spaceBefore=11 if research else 7, spaceAfter=6,
+                                  fontSize=13, leading=16, spaceBefore=10 if research else 7, spaceAfter=6,
                                   keepWithNext=True)
     date_style = ParagraphStyle('date', parent=body_style, fontSize=9, leading=11.6,
                                textColor=colors.HexColor('#666666'), alignment=TA_RIGHT)
@@ -212,7 +212,7 @@ def render(source):
             ('LEFTPADDING', (0, 0), (0, 0), 0), ('RIGHTPADDING', (0, 0), (0, 0), 9),
             ('LEFTPADDING', (1, 0), (1, 0), 4), ('RIGHTPADDING', (1, 0), (1, 0), 0),
             ('TOPPADDING', (0, 0), (-1, -1), 0),
-            ('BOTTOMPADDING', (0, 0), (-1, -1), (6 if research else 4) if index == len(rows) - 1 else 0),
+            ('BOTTOMPADDING', (0, 0), (-1, -1), 4 if index == len(rows) - 1 else 0),
             ]))
             result.append(t)
         return result

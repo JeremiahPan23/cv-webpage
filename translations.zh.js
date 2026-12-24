@@ -487,3 +487,9 @@ Object.assign(window.PORTFOLIO_ZH.copy, {
     "I sang tenor in Shenzhen and Auckland. In November 2026, I joined the CUHK-Shenzhen Chorus on stage for the opening of our new concert hall.": "我在深圳和奥克兰的合唱团都唱男高音。2026 年 11 月，我随香港中文大学（深圳）合唱团登台，参加了学校新音乐厅的启幕音乐会。",
     "The fast passages and octave leaps in “Ode to Joy” put our tenor section to the test. We worked through them together, and I helped fellow tenors find their pitches. By opening night, we could sing those passages with confidence.": "《欢乐颂》里，男高音声部最难唱的是快速乐段和八度跳进。我们一遍遍合练，我也帮声部里的伙伴找准音高。到了启幕音乐会那晚，我们终于能把这些难句唱得从容了。"
 });
+
+Object.assign(window.PORTFOLIO_ZH.copy, {
+    "Study Abroad Leadership Award (University Honors)": "境外学习领导力奖（大学荣誉）",
+    "One of four recipients of the university-wide award, recognizing leadership and support for fellow students during the study abroad programme.": "全校四位获奖者之一，表彰在境外学习期间展现的领导力及对交流学生的支持。",
+    "Official Award Results →": "查看官方获奖名单 →"
+});
